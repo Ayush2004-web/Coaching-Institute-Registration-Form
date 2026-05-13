@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coaching Institute Registration Form</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./Registration.css" />
+  </head>
+  <body>
+
+    <header>
+        <h1>Coaching Institute Registration Form</h1>
+    </header>
+
+    <main>
+        <form>
+
+            <section>
+                <h2>Personal Information</h2>
+
+                <div class="form-group">
+                    <label for="fullName">Full Name :</label>
+                    <input type="text" id="fullName" placeholder="Enter Your Name :">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email :</label>
+                    <input type="text" id=eamil" placeholder="Enter Your Email Address :">
+                </div>
+
+                <div class="form-group">
+                    <label for="mobile">Mobile Number :</label>
+                    <input type="text" id="mobile" placeholder="Enter Your Mobile Number :">
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date Of Birth :</label>
+                    <input type="text" id="dob" placeholder="Enter Your Date Of Birth :">
+                </div>
+            </section>
+
+            <!-- Acadmic -->
+             <section>
+                <h2>Acadmic Details</h2>
+
+             <div class="form-group">
+                <label for="qualification">Last Completed Qualification :</label>
+                <select id="qualifiation">
+                    <option value="">Select Qualification :-</option>
+                    <option>10th</option>
+                    <option>12th</option>
+                    <option>Graduate</option>
+                    <option>Post-Graduate</option>
+                </select>
+             </div>
+
+             <div>
+                <label for="percentage"> Percentage / Grade :</label>
+                <input type="text" id="percentage" placeholder="Enter Your Percentage Or Garde">
+             </div>
+             </section>
+
+             <!-- course info-->
+              <section>
+                <h2>Course Information</h2>
+
+                <div class="form-group">
+                    <label for="course">Preferred Course</label>
+                    <select id="course">
+                    <option value=""> Select Course :</option>
+                    <option>IIT-JEE</option>
+                    <option>NEET</option>
+                    <option>Banking Exam's</option>
+                    <option>UPSC</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="batch">Batch Timimg Preference</label>
+                    <select id="batch">
+                        <option value="">Select Batch :</option>
+                        <option>Morning</option>
+                        <option>Afternoon</option>
+                        <option>Evening</option>
+                        <option>Weekend</option>
+                    </select>
+                </div>
+              </section>
+
+              <!-- address -->
+               <section>
+                <h2>Address</h2>
+                <div class="form-group">
+                    <label for="city">City</label>
+                    <input type="text" id="city" placeholder="Enter Your City Name : ">                    
+                </div>
+
+                <div class="form-group">
+                    <label for="pincode">Pin Code</label>
+                    <input type="text" id="pincode" placeholder="Enter Your Pincode :">
+                </div>
+               </section>
+
+               <!-- guardian -->
+                <section>
+                    <h2>Guardian Details</h2>
+
+                    <div class="form-group">
+                        <label for="guardianName">Guardian's Full Name : </label>
+                        <input type="text" id="guardianName" placeholder="Enter Guardian Name :">
+                    </div>
+                    <div class="form-group">
+                        <label for="guardianMobile">Guardian's Contact Number :</label>
+                        <input type="tel" id="guardianMobile" placeholder="Enter Guardians Mobile Number :">
+                    </div>
+                </section>
+
+                <div class="button-group">
+                <button type="submit">Register</button>
+                <button type="reset">Reset</button>
+            </div>
+
+
+
+        </form>
+    </main>
+
+
+    <!-- scripts -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./Registration.js"></script>
+  </body>
+</html>
